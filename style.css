@@ -1,0 +1,95 @@
+body {
+    background-color: white;
+    color: #1f2937;
+}
+
+header {
+    padding:25px 20px;
+    background-color: #0b1f3a;
+    color: white;
+    h2{
+        margin: 0;
+    }
+}
+
+.service-card {
+    margin: 15px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+.services-container {
+    display: flex;
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.hero {
+    text-align: center;
+    padding: 5
+}
+
+
+
+
+section {
+  padding: 40px 20px;
+}
+
+section h2 {
+  color: #000823;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.why-choose-us p {
+  color: #555;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.why-choose-us ul {
+  max-width: 500px;
+  margin: 15px auto;
+  padding: 0;
+  list-style: none;
+}
+
+section ul li {
+  background-color: #f3f0ff;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-left: 4px solid #6366f1;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #000823;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 20px;
+  margin-top: 30px;
+}
+
+footer p {
+  font-size: 14px;
+  margin: 0;
+}
