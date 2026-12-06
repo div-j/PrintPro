@@ -95,3 +95,69 @@ footer p {
   margin: 0;
 }
 
+
+/* ==== Responsive Web Design ==== */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Flexible content width */
+main {
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+/* Tablet screens */
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    /* Switch from Flexbox to Grid */
+    .services-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 350px;
+        margin: 0;
+    }
+}
+
+
+/* Mobile screens */
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* One column on mobile */
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 350px;
+        margin: 0;
+    }
+  }
